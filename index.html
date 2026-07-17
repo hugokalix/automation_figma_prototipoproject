@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Apresentação interativa do protótipo HealthCorp"
+    >
+
+    <title>HealthCorp | Apresentação Interativa</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Estilos do projeto -->
+    <link rel="stylesheet" href="css/presentation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <noscript>
+        <div class="alert alert-danger m-3">
+            Esta apresentação precisa do JavaScript habilitado para funcionar.
+        </div>
+    </noscript>
+
+    <!-- =====================================================
+         CABEÇALHO PRINCIPAL
+         ===================================================== -->
+    <header class="tour-header sticky-top">
+
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid px-3 px-lg-4">
+
+                <!-- Menu mobile -->
+                <button
+                    class="btn menu-toggle d-lg-none me-2"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#tourSidebar"
+                    aria-controls="tourSidebar"
+                    aria-label="Abrir menu de telas"
+                >
+                    ☰
+                </button>
+
+                <!-- Marca -->
+                <a
+                    href="#"
+                    class="navbar-brand d-flex align-items-center gap-2"
+                    aria-label="HealthCorp"
+                >
+                    <span class="brand-symbol">✚</span>
+
+                    <span class="brand-text">
+                        <strong>HealthCorp</strong>
+                        <small>Tour Interativo</small>
+                    </span>
+                </a>
+
+                <!-- Contador -->
+                <div class="top-screen-counter d-none d-md-flex">
+                    <span>Tela</span>
+
+                    <strong id="currentScreenTop">1</strong>
+
+                    <span>de</span>
+
+                    <strong id="totalScreensTop">5</strong>
+                </div>
+
+                <!-- Controles superiores -->
+                <div class="header-actions ms-auto">
+
+                    <!-- Seleção de dispositivo -->
+                    <div
+                        class="device-selector"
+                        role="group"
+                        aria-label="Selecionar dispositivo"
+                    >
+                        <button
+                            type="button"
+                            class="device-button active"
+                            data-device="desktop"
+                            title="Visualização desktop"
+                            aria-label="Visualização desktop"
+                            aria-pressed="true"
+                        >
+                            <span class="device-icon">▰</span>
+                            <span class="device-label">Desktop</span>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="device-button"
+                            data-device="tablet"
+                            title="Visualização tablet"
+                            aria-label="Visualização tablet"
+                            aria-pressed="false"
+                        >
+                            <span class="device-icon">▯</span>
+                            <span class="device-label">Tablet</span>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="device-button"
+                            data-device="mobile"
+                            title="Visualização celular"
+                            aria-label="Visualização celular"
+                            aria-pressed="false"
+                        >
+                            <span class="device-icon">▯</span>
+                            <span class="device-label">Celular</span>
+                        </button>
+                    </div>
+
+                    <!-- Apresentação em tela cheia -->
+                    <button
+                        type="button"
+                        class="btn presentation-button"
+                        id="fullscreenButton"
+                        title="Abrir apresentação em tela cheia"
+                    >
+                        <span aria-hidden="true">⛶</span>
+
+                        <span class="d-none d-xl-inline">
+                            Apresentar
+                        </span>
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- Barra de progresso -->
+        <div
+            class="progress top-progress"
+            role="progressbar"
+            aria-label="Progresso da apresentação"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="20"
+        >
+            <div
+                class="progress-bar"
+                id="tourProgress"
+                style="width: 20%;"
+            ></div>
+        </div>
+
+    </header>
+
+    <!-- =====================================================
+         CONTEÚDO PRINCIPAL
+         ===================================================== -->
+    <div class="container-fluid presentation-container">
+
+        <div class="row g-0">
+
+            <!-- =================================================
+                 MENU LATERAL
+                 ================================================= -->
+            <aside class="col-lg-2">
+
+                <div
+                    class="offcanvas-lg offcanvas-start tour-sidebar"
+                    tabindex="-1"
+                    id="tourSidebar"
+                    aria-labelledby="tourSidebarTitle"
+                >
+
+                    <div class="offcanvas-header d-lg-none">
+
+                        <h2
+                            class="offcanvas-title"
+                            id="tourSidebarTitle"
+                        >
+                            Jornada HealthCorp
+                        </h2>
+
+                        <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="offcanvas"
+                            data-bs-target="#tourSidebar"
+                            aria-label="Fechar menu"
+                        ></button>
+
+                    </div>
+
+                    <div class="offcanvas-body">
+
+                        <div class="sidebar-content">
+
+                            <div class="sidebar-heading">
+
+                                <span class="sidebar-kicker">
+                                    Jornada principal
+                                </span>
+
+                                <h2>Telas do produto</h2>
+
+                                <p>
+                                    Navegue pelas etapas da experiência
+                                    HealthCorp.
+                                </p>
+
+                            </div>
+
+                            <!-- Preenchido pelo app.js -->
+                            <nav aria-label="Telas da apresentação">
+
+                                <ol
+                                    class="screen-menu"
+                                    id="screenMenu"
+                                ></ol>
+
+                            </nav>
+
+                            <div class="sidebar-summary">
+
+                                <span class="summary-icon">✓</span>
+
+                                <div>
+                                    <strong>Tour autoexplicativo</strong>
+
+                                    <p>
+                                        Cada tela possui descrição,
+                                        funcionalidades e contexto.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </aside>
+
+            <!-- =================================================
+                 APRESENTAÇÃO
+                 ================================================= -->
+            <main class="col-12 col-lg-10">
+
+                <div class="presentation-main">
+
+                    <section
+                        class="screen-presentation"
+                        aria-labelledby="screenTitle"
+                    >
+
+                        <!-- =========================================
+                             COLUNA DA IMAGEM
+                             ========================================= -->
+                        <div class="screen-view-column">
+
+                            <div class="screen-toolbar">
+
+                                <div class="screen-heading">
+
+                                    <span
+                                        class="module-badge"
+                                        id="screenModule"
+                                    >
+                                        Acesso e Segurança
+                                    </span>
+
+                                    <h1 id="screenTitle">
+                                        Login
+                                    </h1>
+
+                                </div>
+
+                                <div class="screen-toolbar-actions">
+
+                                    <!-- Abrir visualizador detalhado -->
+                                    <button
+                                        type="button"
+                                        class="open-viewer-button"
+                                        id="openViewerButton"
+                                        title="Abrir tela em visualização detalhada"
+                                        aria-label="Abrir tela em visualização detalhada"
+                                    >
+                                        <span aria-hidden="true">⛶</span>
+                                        <span class="open-viewer-label">
+                                            Ver tela completa
+                                        </span>
+                                    </button>
+
+                                    <!-- Zoom da visualização principal -->
+                                    <div
+                                        class="zoom-controls"
+                                        role="group"
+                                        aria-label="Controles de zoom"
+                                    >
+                                        <button
+                                            type="button"
+                                            id="zoomOutButton"
+                                            aria-label="Diminuir zoom"
+                                            title="Diminuir zoom"
+                                        >
+                                            −
+                                        </button>
+
+                                        <span id="zoomValue">
+                                            100%
+                                        </span>
+
+                                        <button
+                                            type="button"
+                                            id="zoomInButton"
+                                            aria-label="Aumentar zoom"
+                                            title="Aumentar zoom"
+                                        >
+                                            +
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            id="resetZoomButton"
+                                            aria-label="Restaurar zoom"
+                                            title="Restaurar zoom"
+                                        >
+                                            ↺
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Área do dispositivo -->
+                            <div
+                                class="device-stage device-desktop"
+                                id="deviceStage"
+                                data-device="desktop"
+                            >
+
+                                <div
+                                    class="device-frame"
+                                    id="deviceFrame"
+                                >
+
+                                    <!-- Barra decorativa -->
+                                    <div
+                                        class="device-frame-header"
+                                        aria-hidden="true"
+                                    >
+                                        <div class="device-dots">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+
+                                        <div class="device-address">
+                                            healthcorp.app
+                                        </div>
+                                    </div>
+
+                                    <!-- Carregamento -->
+                                    <div
+                                        class="screen-loading"
+                                        id="screenLoading"
+                                        aria-live="polite"
+                                    >
+                                        <div
+                                            class="spinner-border"
+                                            role="status"
+                                        >
+                                            <span class="visually-hidden">
+                                                Carregando tela...
+                                            </span>
+                                        </div>
+
+                                        <span>Carregando tela...</span>
+                                    </div>
+
+                                    <!-- Imagem -->
+                                    <div
+                                        class="screen-image-wrapper"
+                                        id="screenImageWrapper"
+                                    >
+                                        <img
+                                            src="assets/images/desktop/login.png"
+                                            alt="Tela de login da plataforma HealthCorp"
+                                            class="screen-image"
+                                            id="screenImage"
+                                            draggable="false"
+                                            tabindex="0"
+                                            role="button"
+                                            title="Clique para abrir a visualização detalhada"
+                                            aria-label="Abrir imagem em visualização detalhada"
+                                        >
+
+                                        <!-- Hotspots futuros -->
+                                        <div
+                                            class="hotspot-layer"
+                                            id="hotspotLayer"
+                                            aria-label="Pontos explicativos da tela"
+                                        ></div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Legenda -->
+                            <div class="screen-caption">
+
+                                <span>
+                                    Visualização:
+                                    <strong id="currentDeviceLabel">
+                                        Desktop
+                                    </strong>
+                                </span>
+
+                                <span>
+                                    Clique na tela para visualizar os detalhes.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- =========================================
+                             PAINEL EXPLICATIVO
+                             ========================================= -->
+                        <aside
+                            class="screen-info-panel"
+                            aria-label="Explicação da tela atual"
+                        >
+
+                            <div class="info-panel-header">
+
+                                <span class="info-step">
+                                    Etapa
+                                    <strong id="currentScreenInfo">
+                                        1
+                                    </strong>
+                                </span>
+
+                                <span class="info-total">
+                                    de
+                                    <strong id="totalScreensInfo">
+                                        5
+                                    </strong>
+                                </span>
+
+                            </div>
+
+                            <div
+                                class="info-panel-content"
+                                aria-live="polite"
+                            >
+
+                                <span class="info-label">
+                                    Sobre esta tela
+                                </span>
+
+                                <h2 id="infoTitle">
+                                    Acesso seguro à plataforma
+                                </h2>
+
+                                <p
+                                    class="screen-description"
+                                    id="screenDescription"
+                                >
+                                    Permite que colaboradores, profissionais
+                                    e administradores acessem a HealthCorp de
+                                    forma segura.
+                                </p>
+
+                                <div class="feature-section">
+
+                                    <h3>Principais funcionalidades</h3>
+
+                                    <ul
+                                        class="feature-list"
+                                        id="featureList"
+                                    ></ul>
+
+                                </div>
+
+                                <div class="business-value">
+
+                                    <span class="business-value-icon">
+                                        💡
+                                    </span>
+
+                                    <div>
+                                        <strong>Valor para o cliente</strong>
+
+                                        <p id="screenBusinessValue">
+                                            Centraliza o acesso aos diferentes
+                                            perfis e protege a entrada na
+                                            plataforma.
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                                <!-- Hotspot selecionado -->
+                                <div
+                                    class="selected-feature"
+                                    id="selectedFeature"
+                                    hidden
+                                >
+                                    <button
+                                        type="button"
+                                        class="close-feature"
+                                        id="closeFeatureButton"
+                                        aria-label="Fechar explicação"
+                                    >
+                                        ×
+                                    </button>
+
+                                    <span class="selected-feature-label">
+                                        Funcionalidade selecionada
+                                    </span>
+
+                                    <h3 id="selectedFeatureTitle"></h3>
+
+                                    <p id="selectedFeatureDescription"></p>
+                                </div>
+
+                            </div>
+
+                        </aside>
+
+                    </section>
+
+                    <!-- =================================================
+                         NAVEGAÇÃO INFERIOR
+                         ================================================= -->
+                    <footer class="tour-navigation">
+
+                        <button
+                            type="button"
+                            class="navigation-button navigation-previous"
+                            id="previousButton"
+                            disabled
+                        >
+                            <span aria-hidden="true">←</span>
+
+                            <span>
+                                <small>Tela anterior</small>
+
+                                <strong id="previousScreenName">
+                                    Início
+                                </strong>
+                            </span>
+                        </button>
+
+                        <div class="navigation-status">
+
+                            <span class="navigation-counter">
+                                <strong id="currentScreenBottom">1</strong>
+                                /
+                                <strong id="totalScreensBottom">5</strong>
+                            </span>
+
+                            <div
+                                class="navigation-dots"
+                                id="navigationDots"
+                            ></div>
+
+                        </div>
+
+                        <button
+                            type="button"
+                            class="navigation-button navigation-next"
+                            id="nextButton"
+                        >
+                            <span>
+                                <small>Próxima tela</small>
+
+                                <strong id="nextScreenName">
+                                    Dashboard
+                                </strong>
+                            </span>
+
+                            <span aria-hidden="true">→</span>
+                        </button>
+
+                    </footer>
+
+                </div>
+
+            </main>
+
+        </div>
+    </div>
+
+    <!-- =====================================================
+         VISUALIZADOR DETALHADO
+         Será controlado pelo viewer.js
+         ===================================================== -->
+    <div
+        class="screen-viewer"
+        id="screenViewer"
+        hidden
+        aria-hidden="true"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="viewerTitle"
+    >
+
+        <!-- Cabeçalho do visualizador -->
+        <header class="screen-viewer-header">
+
+            <div class="screen-viewer-title-area">
+
+                <span class="screen-viewer-label">
+                    Visualização detalhada
+                </span>
+
+                <h2 id="viewerTitle">
+                    Tela HealthCorp
+                </h2>
+
+            </div>
+
+            <div
+                class="screen-viewer-controls"
+                role="group"
+                aria-label="Controles do visualizador"
+            >
+
+                <!-- Diminuir zoom -->
+                <button
+                    type="button"
+                    class="viewer-control-button"
+                    id="viewerZoomOut"
+                    title="Diminuir zoom"
+                    aria-label="Diminuir zoom"
+                >
+                    −
+                </button>
+
+                <!-- Percentual -->
+                <span
+                    class="viewer-zoom-value"
+                    id="viewerZoomValue"
+                    aria-live="polite"
+                >
+                    100%
+                </span>
+
+                <!-- Aumentar zoom -->
+                <button
+                    type="button"
+                    class="viewer-control-button"
+                    id="viewerZoomIn"
+                    title="Aumentar zoom"
+                    aria-label="Aumentar zoom"
+                >
+                    +
+                </button>
+
+                <!-- Ajustar à tela -->
+                <button
+                    type="button"
+                    class="viewer-control-button viewer-control-text"
+                    id="viewerFit"
+                    title="Ajustar imagem à tela"
+                >
+                    Ajustar
+                </button>
+
+                <!-- Tamanho real -->
+                <button
+                    type="button"
+                    class="viewer-control-button viewer-control-text"
+                    id="viewerActualSize"
+                    title="Mostrar imagem em tamanho real"
+                >
+                    100%
+                </button>
+
+                <!-- Restaurar posição -->
+                <button
+                    type="button"
+                    class="viewer-control-button viewer-control-text"
+                    id="viewerReset"
+                    title="Restaurar zoom e posição"
+                >
+                    Restaurar
+                </button>
+
+                <!-- Tela cheia -->
+                <button
+                    type="button"
+                    class="viewer-control-button viewer-control-text"
+                    id="viewerFullscreen"
+                    title="Abrir visualizador em tela cheia"
+                >
+                    <span aria-hidden="true">⛶</span>
+                    <span class="viewer-button-label">
+                        Tela cheia
+                    </span>
+                </button>
+
+                <!-- Fechar -->
+                <button
+                    type="button"
+                    class="viewer-close-button"
+                    id="viewerClose"
+                    title="Fechar visualizador"
+                    aria-label="Fechar visualizador"
+                >
+                    ×
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Área navegável -->
+        <main
+            class="screen-viewer-stage"
+            id="viewerStage"
+            tabindex="0"
+            aria-label="Imagem ampliada. Arraste para movimentar."
+        >
+
+            <div
+                class="viewer-image-container"
+                id="viewerImageContainer"
+            >
+                <img
+                    id="viewerImage"
+                    class="screen-viewer-image"
+                    src=""
+                    alt=""
+                    draggable="false"
+                >
+            </div>
+
+            <!-- Estado de carregamento -->
+            <div
+                class="viewer-loading"
+                id="viewerLoading"
+                hidden
+            >
+                <div
+                    class="spinner-border"
+                    role="status"
+                >
+                    <span class="visually-hidden">
+                        Carregando imagem...
+                    </span>
+                </div>
+
+                <span>Carregando imagem...</span>
+            </div>
+
+            <!-- Aviso de erro -->
+            <div
+                class="viewer-error"
+                id="viewerError"
+                hidden
+                role="alert"
+            >
+                <strong>Não foi possível abrir a imagem.</strong>
+
+                <span>
+                    Verifique o caminho e o nome do arquivo.
+                </span>
+            </div>
+
+        </main>
+
+        <!-- Rodapé de ajuda -->
+        <footer class="screen-viewer-footer">
+
+            <div class="viewer-help">
+
+                <span>
+                    🖱️ Arraste para movimentar
+                </span>
+
+                <span>
+                    ↕ Use a roda do mouse para ampliar
+                </span>
+
+                <span>
+                    ⌨ Use +, − e 0
+                </span>
+
+                <span>
+                    Esc para fechar
+                </span>
+
+            </div>
+
+            <div class="viewer-position-status">
+
+                <span>
+                    Zoom:
+                    <strong id="viewerZoomStatus">100%</strong>
+                </span>
+
+                <span>
+                    Posição:
+                    <strong id="viewerPositionStatus">0, 0</strong>
+                </span>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+    <!-- =====================================================
+         MODAL DE CONCLUSÃO
+         ===================================================== -->
+    <div
+        class="modal fade"
+        id="completionModal"
+        tabindex="-1"
+        aria-labelledby="completionModalTitle"
+        aria-hidden="true"
+    >
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content completion-modal">
+
+                <div class="modal-body text-center">
+
+                    <div class="completion-icon">
+                        ✓
+                    </div>
+
+                    <h2 id="completionModalTitle">
+                        Jornada concluída!
+                    </h2>
+
+                    <p>
+                        Você finalizou a apresentação inicial da
+                        plataforma HealthCorp.
+                    </p>
+
+                    <div class="completion-actions">
+
+                        <button
+                            type="button"
+                            class="btn btn-outline-secondary"
+                            data-bs-dismiss="modal"
+                        >
+                            Fechar
+                        </button>
+
+                        <button
+                            type="button"
+                            class="btn restart-button"
+                            id="restartTourButton"
+                        >
+                            Reiniciar apresentação
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+    <!-- Dados das telas -->
+    <script src="js/screens.js"></script>
+
+    <!-- Funcionamento principal -->
+    <script src="js/app.js"></script>
+
+    <!-- Visualizador detalhado -->
+    <script src="js/viewer.js"></script>
+
+</body>
+</html>

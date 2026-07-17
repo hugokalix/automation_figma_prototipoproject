@@ -1,0 +1,1932 @@
+/* ============================================================
+   HEALTHCORP — RESPONSIVIDADE DA APRESENTAÇÃO
+   Arquivo: css/responsive.css
+
+   Breakpoints principais:
+   - Desktop grande: acima de 1400px
+   - Notebook: até 1399px
+   - Desktop pequeno: até 1199px
+   - Tablet: até 991px
+   - Celular: até 767px
+   - Celular pequeno: até 575px
+   ============================================================ */
+
+
+/* ============================================================
+   1. DESKTOPS GRANDES
+   Acima de 1400px
+   ============================================================ */
+
+@media (min-width: 1400px) {
+
+    .presentation-main {
+        padding: 26px;
+    }
+
+    .screen-presentation {
+        grid-template-columns:
+            minmax(0, 1fr)
+            360px;
+
+        gap: 24px;
+    }
+
+    .device-stage {
+        min-height: 600px;
+        padding: 24px;
+    }
+
+    .screen-info-panel {
+        max-height: calc(
+            100vh - var(--hc-header-height) - 130px
+        );
+    }
+
+    .info-panel-content {
+        padding: 26px;
+    }
+
+    .tour-navigation {
+        margin-top: 20px;
+    }
+}
+
+
+/* ============================================================
+   2. NOTEBOOKS E DESKTOPS MÉDIOS
+   Até 1399px
+   ============================================================ */
+
+@media (max-width: 1399.98px) {
+
+    .presentation-main {
+        padding: 18px;
+    }
+
+    .screen-presentation {
+        grid-template-columns:
+            minmax(0, 1fr)
+            315px;
+
+        gap: 17px;
+    }
+
+    .sidebar-content {
+        padding:
+            22px
+            14px
+            18px;
+    }
+
+    .sidebar-heading {
+        padding:
+            0
+            6px
+            18px;
+    }
+
+    .sidebar-heading h2 {
+        font-size: 18px;
+    }
+
+    .screen-menu-item {
+        gap: 10px;
+        min-height: 60px;
+        padding: 9px;
+    }
+
+    .screen-menu-number {
+        width: 34px;
+        height: 34px;
+    }
+
+    .screen-menu-content strong {
+        font-size: 12px;
+    }
+
+    .device-stage {
+        min-height: 500px;
+        padding: 17px;
+    }
+
+    .info-panel-content {
+        padding: 20px;
+    }
+
+    .info-panel-content > h2 {
+        font-size: 19px;
+    }
+
+    .screen-description {
+        margin-bottom: 19px;
+    }
+
+    .feature-list {
+        gap: 8px;
+    }
+
+    .feature-list li {
+        font-size: 10.5px;
+    }
+
+    .business-value {
+        margin-top: 18px;
+    }
+}
+
+
+/* ============================================================
+   3. NOTEBOOKS PEQUENOS
+   Até 1199px
+   ============================================================ */
+
+@media (max-width: 1199.98px) {
+
+    .presentation-main {
+        padding: 15px;
+    }
+
+    .screen-presentation {
+        grid-template-columns:
+            minmax(0, 1fr)
+            285px;
+
+        gap: 14px;
+    }
+
+    .device-label {
+        display: none;
+    }
+
+    .device-button {
+        min-width: 36px;
+        padding-inline: 9px;
+    }
+
+    .sidebar-content {
+        padding-inline: 11px;
+    }
+
+    .sidebar-heading {
+        padding-inline: 5px;
+    }
+
+    .sidebar-heading p {
+        font-size: 11px;
+    }
+
+    .screen-menu-item {
+        padding-inline: 7px;
+    }
+
+    .screen-menu-content small {
+        font-size: 9px;
+    }
+
+    .sidebar-summary {
+        padding: 11px;
+    }
+
+    .sidebar-summary p {
+        display: none;
+    }
+
+    .device-stage {
+        min-height: 450px;
+        padding: 14px;
+    }
+
+    .screen-toolbar {
+        margin-bottom: 11px;
+    }
+
+    .screen-heading h1 {
+        font-size: 23px;
+    }
+
+    .module-badge {
+        margin-bottom: 5px;
+    }
+
+    .info-panel-content {
+        padding: 17px;
+    }
+
+    .info-panel-content > h2 {
+        font-size: 18px;
+    }
+
+    .screen-description {
+        font-size: 11px;
+    }
+
+    .business-value {
+        padding: 11px;
+    }
+
+    .tour-navigation {
+        grid-template-columns:
+            minmax(150px, 1fr)
+            auto
+            minmax(150px, 1fr);
+
+        gap: 12px;
+
+        margin-top: 14px;
+        padding: 10px 11px;
+    }
+
+    .navigation-button {
+        min-height: 46px;
+        padding-inline: 12px;
+    }
+
+    .navigation-button strong {
+        max-width: 145px;
+    }
+}
+
+
+/* ============================================================
+   4. TABLETS E TELAS MENORES QUE LG
+   Até 991px
+   ============================================================ */
+
+@media (max-width: 991.98px) {
+
+    :root {
+        --hc-header-height: 70px;
+    }
+
+    .tour-header .navbar {
+        min-height: var(--hc-header-height);
+    }
+
+    .presentation-container,
+    .presentation-container > .row {
+        min-height: calc(
+            100vh - var(--hc-header-height)
+        );
+    }
+
+    .presentation-main {
+        min-height: calc(
+            100vh - var(--hc-header-height)
+        );
+
+        padding: 18px;
+    }
+
+    /*
+       O menu lateral passa a funcionar como
+       Offcanvas do Bootstrap.
+    */
+
+    .tour-sidebar {
+        width: min(330px, 88vw) !important;
+        height: 100vh;
+
+        border-right: 0;
+        box-shadow:
+            18px 0 45px
+            rgba(23, 43, 49, 0.18);
+    }
+
+    .tour-sidebar .offcanvas-body {
+        height: auto;
+    }
+
+    .sidebar-content {
+        min-height: calc(100vh - 67px);
+        padding:
+            20px
+            16px;
+    }
+
+    .sidebar-heading p {
+        display: block;
+    }
+
+    .sidebar-summary p {
+        display: block;
+    }
+
+    /*
+       A imagem fica acima e o painel explicativo
+       passa para baixo.
+    */
+
+    .screen-presentation {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .screen-view-column {
+        width: 100%;
+    }
+
+    .device-stage {
+        min-height: 440px;
+    }
+
+    .screen-info-panel {
+        width: 100%;
+        max-height: none;
+    }
+
+    .info-panel-content {
+        overflow: visible;
+        padding: 22px;
+    }
+
+    .feature-list {
+        display: grid;
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        column-gap: 20px;
+        row-gap: 11px;
+    }
+
+    .business-value {
+        max-width: 100%;
+    }
+
+    .screen-caption {
+        padding-inline: 3px;
+    }
+
+    .tour-navigation {
+        position: relative;
+    }
+}
+
+
+/* ============================================================
+   5. TABLETS MENORES E CELULARES GRANDES
+   Até 767px
+   ============================================================ */
+
+@media (max-width: 767.98px) {
+
+    :root {
+        --hc-header-height: 64px;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    .tour-header .navbar {
+        min-height: var(--hc-header-height);
+        padding-block: 7px;
+    }
+
+    .tour-header .container-fluid {
+        flex-wrap: nowrap;
+    }
+
+    .navbar-brand {
+        margin-right: 8px;
+    }
+
+    .brand-symbol {
+        width: 38px;
+        height: 38px;
+
+        border-radius: 10px;
+
+        font-size: 20px;
+    }
+
+    .brand-text strong {
+        font-size: 15px;
+    }
+
+    .brand-text small {
+        display: none;
+    }
+
+    .menu-toggle {
+        width: 38px;
+        height: 38px;
+        margin-right: 7px !important;
+
+        font-size: 19px;
+    }
+
+    .header-actions {
+        gap: 7px;
+    }
+
+    .device-selector {
+        padding: 3px;
+        border-radius: 10px;
+    }
+
+    .device-button {
+        min-width: 32px;
+        min-height: 32px;
+        padding: 5px 7px;
+
+        border-radius: 7px;
+    }
+
+    .device-icon {
+        font-size: 14px;
+    }
+
+    .presentation-button {
+        width: 36px;
+        min-height: 36px;
+        padding: 0;
+
+        border-radius: 9px;
+    }
+
+    .presentation-container,
+    .presentation-container > .row {
+        min-height: calc(
+            100vh - var(--hc-header-height)
+        );
+    }
+
+    .presentation-main {
+        min-height: calc(
+            100vh - var(--hc-header-height)
+        );
+
+        padding: 13px;
+    }
+
+    .screen-presentation {
+        gap: 14px;
+    }
+
+    .screen-toolbar {
+        align-items: center;
+        margin-bottom: 10px;
+    }
+
+    .screen-heading h1 {
+        font-size: 21px;
+    }
+
+    .module-badge {
+        padding:
+            4px
+            8px;
+
+        font-size: 9px;
+    }
+
+    .zoom-controls {
+        padding: 3px;
+    }
+
+    .zoom-controls button {
+        width: 29px;
+        height: 29px;
+
+        font-size: 16px;
+    }
+
+    #zoomValue {
+        min-width: 48px;
+        font-size: 10px;
+    }
+
+    .device-stage {
+        min-height: 360px;
+        padding: 11px;
+
+        border-radius: 15px;
+    }
+
+    .device-frame {
+        border-radius: 11px;
+    }
+
+    .device-frame-header {
+        height: 34px;
+        padding-inline: 10px;
+    }
+
+    .device-dots span {
+        width: 7px;
+        height: 7px;
+    }
+
+    .device-address {
+        max-width: 260px;
+        padding:
+            3px
+            20px;
+
+        font-size: 9px;
+    }
+
+    .screen-loading {
+        inset:
+            34px
+            0
+            0;
+    }
+
+    .screen-caption {
+        font-size: 9px;
+    }
+
+    .screen-caption span:last-child {
+        display: none;
+    }
+
+    .info-panel-header {
+        min-height: 44px;
+    }
+
+    .info-panel-content {
+        padding: 19px;
+    }
+
+    .info-panel-content > h2 {
+        font-size: 18px;
+    }
+
+    .screen-description {
+        margin-bottom: 18px;
+
+        font-size: 11px;
+        line-height: 1.65;
+    }
+
+    .feature-section {
+        padding-top: 16px;
+    }
+
+    .feature-list {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .feature-list li {
+        font-size: 10.5px;
+    }
+
+    .business-value {
+        margin-top: 17px;
+    }
+
+    /*
+       Navegação passa para duas linhas:
+       contador acima e botões abaixo.
+    */
+
+    .tour-navigation {
+        display: grid;
+        grid-template-columns:
+            1fr
+            1fr;
+
+        grid-template-areas:
+            "status status"
+            "previous next";
+
+        gap: 9px;
+
+        margin-top: 13px;
+        padding: 10px;
+    }
+
+    .navigation-previous {
+        grid-area: previous;
+        justify-self: stretch;
+    }
+
+    .navigation-next {
+        grid-area: next;
+        justify-self: stretch;
+    }
+
+    .navigation-status {
+        grid-area: status;
+    }
+
+    .navigation-button {
+        width: 100%;
+        min-width: 0;
+        min-height: 45px;
+        padding:
+            7px
+            10px;
+    }
+
+    .navigation-button strong {
+        max-width: 130px;
+        font-size: 11px;
+    }
+
+    .navigation-button small {
+        font-size: 8px;
+    }
+
+    .navigation-dots {
+        gap: 6px;
+    }
+
+    .completion-modal .modal-body {
+        padding:
+            36px
+            24px
+            29px;
+    }
+}
+
+
+/* ============================================================
+   6. CELULARES
+   Até 575px
+   ============================================================ */
+
+@media (max-width: 575.98px) {
+
+    .brand-text {
+        display: none;
+    }
+
+    .navbar-brand {
+        margin-right: 3px;
+    }
+
+    .header-actions {
+        margin-left: auto !important;
+    }
+
+    .device-selector {
+        gap: 1px;
+    }
+
+    .device-button {
+        min-width: 30px;
+        min-height: 30px;
+        padding: 4px 6px;
+    }
+
+    .presentation-button {
+        width: 33px;
+        min-height: 33px;
+    }
+
+    .presentation-main {
+        padding: 10px;
+    }
+
+    .screen-toolbar {
+        align-items: flex-end;
+        gap: 8px;
+    }
+
+    .screen-heading {
+        flex: 1;
+    }
+
+    .screen-heading h1 {
+        overflow: hidden;
+
+        font-size: 19px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .module-badge {
+        max-width: 190px;
+        overflow: hidden;
+
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .zoom-controls {
+        flex: 0 0 auto;
+    }
+
+    /*
+       Em celular pequeno escondemos o percentual
+       para economizar espaço.
+    */
+
+    #zoomValue {
+        display: none;
+    }
+
+    .zoom-controls button {
+        width: 28px;
+        height: 28px;
+    }
+
+    .device-stage {
+        min-height: 300px;
+        padding: 7px;
+
+        border-radius: 12px;
+    }
+
+    .device-frame {
+        max-width: 100%;
+    }
+
+    .device-tablet .device-frame {
+        border-width: 6px;
+        border-radius: 18px;
+    }
+
+    .device-mobile .device-frame {
+        border-width: 6px;
+        border-radius: 20px;
+    }
+
+    .device-frame-header {
+        height: 30px;
+        padding-inline: 8px;
+    }
+
+    .device-address {
+        max-width: 180px;
+        padding:
+            3px
+            12px;
+
+        font-size: 8px;
+    }
+
+    .screen-loading {
+        inset:
+            30px
+            0
+            0;
+
+        min-height: 210px;
+    }
+
+    .screen-caption {
+        padding-top: 7px;
+    }
+
+    .screen-info-panel {
+        border-radius: 15px;
+    }
+
+    .info-panel-content {
+        padding: 16px;
+    }
+
+    .info-label {
+        margin-bottom: 6px;
+        font-size: 9px;
+    }
+
+    .info-panel-content > h2 {
+        margin-bottom: 10px;
+        font-size: 17px;
+    }
+
+    .feature-section h3 {
+        font-size: 11px;
+    }
+
+    .feature-list li {
+        gap: 8px;
+    }
+
+    .feature-check {
+        width: 18px;
+        height: 18px;
+    }
+
+    .business-value {
+        gap: 9px;
+        padding: 11px;
+    }
+
+    .business-value-icon {
+        width: 29px;
+        height: 29px;
+    }
+
+    .tour-navigation {
+        border-radius: 13px;
+    }
+
+    .navigation-button {
+        gap: 7px;
+        padding-inline: 8px;
+    }
+
+    .navigation-button > span[aria-hidden="true"] {
+        font-size: 18px;
+    }
+
+    .navigation-button strong {
+        max-width: 105px;
+        font-size: 10px;
+    }
+
+    .navigation-counter {
+        display: none;
+    }
+
+    .navigation-dot {
+        width: 7px;
+        height: 7px;
+    }
+
+    .navigation-dot.active {
+        width: 21px;
+    }
+
+    .completion-actions {
+        flex-direction: column;
+    }
+
+    .completion-actions .btn {
+        width: 100%;
+    }
+}
+
+
+/* ============================================================
+   7. CELULARES MUITO PEQUENOS
+   Até 420px
+   ============================================================ */
+
+@media (max-width: 420px) {
+
+    .menu-toggle {
+        width: 34px;
+        height: 34px;
+    }
+
+    .brand-symbol {
+        width: 34px;
+        height: 34px;
+
+        font-size: 18px;
+    }
+
+    .device-button {
+        min-width: 27px;
+        min-height: 28px;
+        padding-inline: 5px;
+    }
+
+    .device-icon {
+        font-size: 13px;
+    }
+
+    .presentation-button {
+        width: 30px;
+        min-height: 30px;
+    }
+
+    .screen-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .screen-heading {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .zoom-controls {
+        margin-left: auto;
+    }
+
+    .device-stage {
+        min-height: 270px;
+        padding: 5px;
+    }
+
+    .device-address {
+        max-width: 140px;
+    }
+
+    .screen-caption {
+        justify-content: center;
+    }
+
+    .tour-navigation {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+    }
+
+    .navigation-button small {
+        display: none;
+    }
+
+    .navigation-button strong {
+        max-width: 90px;
+    }
+
+    .navigation-next {
+        padding-left: 7px;
+    }
+
+    .navigation-previous {
+        padding-right: 7px;
+    }
+}
+
+
+/* ============================================================
+   8. TELAS BAIXAS / NOTEBOOKS COM POUCA ALTURA
+   ============================================================ */
+
+@media (
+    min-width: 992px
+) and (
+    max-height: 760px
+) {
+
+    .presentation-main {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .screen-toolbar {
+        margin-bottom: 8px;
+    }
+
+    .module-badge {
+        margin-bottom: 4px;
+    }
+
+    .screen-heading h1 {
+        font-size: 22px;
+    }
+
+    .device-stage {
+        min-height: 390px;
+        padding: 11px;
+    }
+
+    .info-panel-content {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .screen-description {
+        margin-bottom: 15px;
+    }
+
+    .feature-section {
+        padding-top: 14px;
+    }
+
+    .feature-list {
+        gap: 7px;
+    }
+
+    .business-value {
+        margin-top: 14px;
+    }
+
+    .tour-navigation {
+        margin-top: 10px;
+        padding-block: 8px;
+    }
+
+    .navigation-button {
+        min-height: 43px;
+    }
+}
+
+
+/* ============================================================
+   9. CELULAR EM MODO PAISAGEM
+   ============================================================ */
+
+@media (
+    max-width: 991.98px
+) and (
+    orientation: landscape
+) and (
+    max-height: 550px
+) {
+
+    .tour-header {
+        position: relative !important;
+    }
+
+    .presentation-main {
+        padding-top: 10px;
+    }
+
+    .device-stage {
+        min-height: 300px;
+    }
+
+    .screen-info-panel {
+        max-height: none;
+    }
+}
+
+
+/* ============================================================
+   10. TELA CHEIA EM DISPOSITIVOS MENORES
+   ============================================================ */
+
+@media (max-width: 991.98px) {
+
+    :fullscreen .presentation-main {
+        padding:
+            12px
+            14px;
+    }
+
+    :fullscreen .device-stage {
+        min-height: 480px;
+    }
+}
+
+@media (max-width: 767.98px) {
+
+    :fullscreen .device-stage {
+        min-height: 350px;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    :fullscreen .device-stage {
+        min-height: 290px;
+    }
+}
+
+
+/* ============================================================
+   11. DISPOSITIVOS COM TOQUE
+   ============================================================ */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .screen-menu-item:hover,
+    .navigation-button:hover,
+    .device-button:hover,
+    .presentation-button:hover {
+        transform: none;
+    }
+
+    .screen-menu-item,
+    .navigation-button,
+    .device-button,
+    .navigation-dot,
+    .hotspot-button {
+        touch-action: manipulation;
+    }
+
+    .navigation-dot {
+        position: relative;
+    }
+
+    /*
+       Amplia apenas a área sensível ao toque,
+       sem aumentar visualmente o ponto.
+    */
+
+    .navigation-dot::before {
+        position: absolute;
+        inset: -8px;
+
+        content: "";
+    }
+}
+
+
+/* ============================================================
+   12. PREFERÊNCIA POR ALTO CONTRASTE
+   ============================================================ */
+
+@media (prefers-contrast: more) {
+
+    :root {
+        --hc-border: #a9b7bc;
+        --hc-border-light: #c8d2d5;
+        --hc-text-secondary: #3f5056;
+        --hc-text-muted: #57676c;
+    }
+
+    .screen-menu-item.active,
+    .screen-info-panel,
+    .device-stage,
+    .tour-navigation {
+        border-width: 2px;
+    }
+
+    .navigation-dot {
+        border: 1px solid var(--hc-text);
+    }
+}
+
+/* ============================================================
+   13. RESPONSIVIDADE DO VISUALIZADOR DETALHADO
+   Adicionar no final do arquivo responsive.css
+   ============================================================ */
+
+
+/* ============================================================
+   13.1 NOTEBOOKS E DESKTOPS MENORES
+   Até 1199px
+   ============================================================ */
+
+@media (max-width: 1199.98px) {
+
+    .screen-toolbar-actions {
+        gap: 7px;
+    }
+
+    .open-viewer-button {
+        min-height: 39px;
+        padding-inline: 11px;
+    }
+
+    .screen-viewer-header {
+        min-height: 70px;
+        padding:
+            10px
+            15px;
+    }
+
+    .screen-viewer-title-area h2 {
+        max-width: 350px;
+        font-size: 16px;
+    }
+
+    .screen-viewer-controls {
+        gap: 5px;
+    }
+
+    .viewer-control-button,
+    .viewer-close-button {
+        height: 36px;
+        padding-inline: 10px;
+    }
+
+    .viewer-control-button:not(.viewer-control-text) {
+        width: 36px;
+    }
+
+    .viewer-zoom-value {
+        min-width: 53px;
+        height: 36px;
+    }
+
+    .screen-viewer-footer {
+        padding-inline: 15px;
+    }
+
+    .viewer-help {
+        gap:
+            6px
+            11px;
+    }
+}
+
+
+/* ============================================================
+   13.2 TABLETS
+   Até 991px
+   ============================================================ */
+
+@media (max-width: 991.98px) {
+
+    /*
+       Barra acima da imagem principal.
+    */
+
+    .screen-toolbar {
+        align-items: center;
+    }
+
+    .screen-toolbar-actions {
+        flex: 0 0 auto;
+    }
+
+    .open-viewer-button {
+        min-height: 38px;
+    }
+
+    /*
+       O cabeçalho do visualizador passa a ter
+       duas linhas: título acima e controles abaixo.
+    */
+
+    .screen-viewer-header {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: center;
+        gap: 9px;
+
+        min-height: auto;
+        padding:
+            11px
+            13px;
+    }
+
+    .screen-viewer-title-area {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .screen-viewer-label {
+        margin-bottom: 0;
+    }
+
+    .screen-viewer-title-area h2 {
+        flex: 1;
+
+        max-width: none;
+
+        font-size: 15px;
+        text-align: right;
+    }
+
+    /*
+       Os controles podem ser rolados horizontalmente
+       quando não couberem na largura disponível.
+    */
+
+    .screen-viewer-controls {
+        width: 100%;
+        max-width: 100%;
+        padding-bottom: 2px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        justify-content: flex-start;
+
+        scrollbar-width: thin;
+        scrollbar-color:
+            rgba(255, 255, 255, 0.3)
+            transparent;
+
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .screen-viewer-controls::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .screen-viewer-controls::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.3);
+        border-radius: 999px;
+    }
+
+    .viewer-control-button,
+    .viewer-close-button,
+    .viewer-zoom-value {
+        flex: 0 0 auto;
+    }
+
+    /*
+       Rodapé do visualizador em duas linhas.
+    */
+
+    .screen-viewer-footer {
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: center;
+        gap: 7px;
+
+        min-height: auto;
+        padding:
+            8px
+            13px;
+    }
+
+    .viewer-help {
+        justify-content: center;
+    }
+
+    .viewer-position-status {
+        justify-content: center;
+    }
+
+    /*
+       Ajuste da área de imagem.
+    */
+
+    .screen-viewer-stage {
+        min-height: 0;
+    }
+
+    .viewer-loading,
+    .viewer-error {
+        min-width: min(280px, 80vw);
+    }
+}
+
+
+/* ============================================================
+   13.3 CELULARES E TABLETS MENORES
+   Até 767px
+   ============================================================ */
+
+@media (max-width: 767.98px) {
+
+    /*
+       Barra de ferramentas da apresentação.
+    */
+
+    .screen-toolbar {
+        align-items: flex-end;
+    }
+
+    .screen-toolbar-actions {
+        gap: 6px;
+    }
+
+    .open-viewer-button {
+        min-height: 35px;
+        padding:
+            6px
+            9px;
+
+        border-radius: 9px;
+    }
+
+    .open-viewer-button span:first-child {
+        font-size: 15px;
+    }
+
+    .open-viewer-label {
+        font-size: 10px;
+    }
+
+    /*
+       Visualizador.
+    */
+
+    .screen-viewer {
+        grid-template-rows:
+            auto
+            minmax(0, 1fr)
+            auto;
+    }
+
+    .screen-viewer-header {
+        gap: 7px;
+
+        padding:
+            8px
+            9px;
+    }
+
+    .screen-viewer-title-area {
+        gap: 8px;
+    }
+
+    .screen-viewer-label {
+        flex: 0 0 auto;
+
+        font-size: 8px;
+        letter-spacing: 0.8px;
+    }
+
+    .screen-viewer-title-area h2 {
+        font-size: 14px;
+    }
+
+    .screen-viewer-controls {
+        gap: 4px;
+    }
+
+    .viewer-control-button,
+    .viewer-close-button {
+        height: 34px;
+
+        border-radius: 8px;
+
+        font-size: 10px;
+    }
+
+    .viewer-control-button {
+        padding-inline: 9px;
+    }
+
+    .viewer-control-button:not(.viewer-control-text) {
+        width: 34px;
+        padding: 0;
+
+        font-size: 17px;
+    }
+
+    .viewer-control-text {
+        padding-inline: 9px;
+    }
+
+    .viewer-zoom-value {
+        min-width: 48px;
+        height: 34px;
+
+        border-radius: 8px;
+
+        font-size: 10px;
+    }
+
+    .viewer-close-button {
+        width: 35px;
+        padding: 0;
+        margin-left: 2px;
+
+        font-size: 22px;
+    }
+
+    /*
+       Área navegável.
+    */
+
+    .screen-viewer-stage {
+        background-size: 20px 20px;
+
+        background-position:
+            0 0,
+            0 10px,
+            10px -10px,
+            -10px 0;
+    }
+
+    .screen-viewer-image {
+        border-radius: 3px;
+
+        box-shadow:
+            0 18px 45px rgba(0, 0, 0, 0.5),
+            0 0 0 1px rgba(255, 255, 255, 0.07);
+    }
+
+    /*
+       Carregamento e erro.
+    */
+
+    .viewer-loading,
+    .viewer-error {
+        min-width: min(250px, 84vw);
+        padding: 19px;
+
+        border-radius: 13px;
+
+        font-size: 11px;
+    }
+
+    .viewer-loading .spinner-border {
+        width: 31px;
+        height: 31px;
+    }
+
+    /*
+       Rodapé.
+    */
+
+    .screen-viewer-footer {
+        gap: 5px;
+
+        padding:
+            7px
+            9px;
+
+        font-size: 9px;
+    }
+
+    .viewer-help {
+        gap:
+            5px
+            10px;
+    }
+
+    /*
+       Esconde algumas instruções secundárias.
+    */
+
+    .viewer-help span:nth-child(3),
+    .viewer-help span:nth-child(4) {
+        display: none;
+    }
+
+    .viewer-position-status {
+        gap: 12px;
+    }
+}
+
+
+/* ============================================================
+   13.4 CELULARES
+   Até 575px
+   ============================================================ */
+
+@media (max-width: 575.98px) {
+
+    /*
+       Botão de abrir visualizador:
+       mostra apenas o ícone para economizar espaço.
+    */
+
+    .open-viewer-button {
+        width: 35px;
+        min-width: 35px;
+        height: 35px;
+        padding: 0;
+    }
+
+    .open-viewer-label {
+        display: none;
+    }
+
+    /*
+       Evita conflito entre o botão e o zoom principal.
+    */
+
+    .screen-toolbar-actions {
+        align-items: center;
+    }
+
+    /*
+       Cabeçalho do visualizador.
+    */
+
+    .screen-viewer-header {
+        padding:
+            max(7px, env(safe-area-inset-top))
+            7px
+            7px;
+    }
+
+    .screen-viewer-title-area {
+        min-height: 26px;
+    }
+
+    .screen-viewer-label {
+        display: none;
+    }
+
+    .screen-viewer-title-area h2 {
+        overflow: hidden;
+
+        font-size: 13px;
+        text-align: left;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    /*
+       Controles com área de toque adequada.
+    */
+
+    .viewer-control-button,
+    .viewer-close-button {
+        min-width: 38px;
+        height: 38px;
+    }
+
+    .viewer-control-button:not(.viewer-control-text) {
+        width: 38px;
+    }
+
+    .viewer-control-text {
+        min-width: auto;
+        padding-inline: 10px;
+    }
+
+    .viewer-zoom-value {
+        min-width: 48px;
+        height: 38px;
+    }
+
+    /*
+       Oculta o texto do botão de tela cheia,
+       deixando somente o ícone.
+    */
+
+    #viewerFullscreen {
+        width: 38px;
+        padding: 0;
+    }
+
+    .viewer-button-label {
+        display: none;
+    }
+
+    .viewer-close-button {
+        margin-left: 0;
+    }
+
+    /*
+       Rodapé simplificado.
+    */
+
+    .screen-viewer-footer {
+        padding:
+            6px
+            7px
+            max(6px, env(safe-area-inset-bottom));
+    }
+
+    .viewer-help {
+        justify-content: center;
+    }
+
+    .viewer-help span:nth-child(2) {
+        display: none;
+    }
+
+    .viewer-position-status {
+        justify-content: center;
+
+        font-size: 8px;
+    }
+
+    /*
+       No celular, o status de posição ocupa muito espaço.
+    */
+
+    .viewer-position-status span:last-child {
+        display: none;
+    }
+}
+
+
+/* ============================================================
+   13.5 CELULARES MUITO PEQUENOS
+   Até 420px
+   ============================================================ */
+
+@media (max-width: 420px) {
+
+    /*
+       A barra principal pode quebrar em duas linhas.
+    */
+
+    .screen-toolbar {
+        flex-wrap: wrap;
+    }
+
+    .screen-toolbar-actions {
+        width: 100%;
+
+        justify-content: flex-end;
+    }
+
+    /*
+       Controles menores, mantendo área de toque.
+    */
+
+    .screen-viewer-controls {
+        padding-bottom: 3px;
+    }
+
+    .viewer-control-button,
+    .viewer-close-button {
+        min-width: 36px;
+        height: 36px;
+    }
+
+    .viewer-control-button:not(.viewer-control-text) {
+        width: 36px;
+    }
+
+    .viewer-zoom-value {
+        min-width: 45px;
+        height: 36px;
+    }
+
+    /*
+       Os textos maiores ocupam espaço demais.
+       Mantemos somente os controles fundamentais.
+    */
+
+    #viewerActualSize {
+        display: none;
+    }
+
+    .viewer-control-text {
+        padding-inline: 8px;
+    }
+
+    .screen-viewer-footer {
+        font-size: 8px;
+    }
+
+    .viewer-position-status {
+        display: none;
+    }
+
+    .viewer-loading,
+    .viewer-error {
+        min-width: min(230px, 88vw);
+        padding: 16px;
+    }
+}
+
+
+/* ============================================================
+   13.6 CELULAR EM MODO PAISAGEM
+   ============================================================ */
+
+@media (
+    max-width: 991.98px
+) and (
+    orientation: landscape
+) and (
+    max-height: 600px
+) {
+
+    /*
+       Reduz cabeçalho e rodapé para aumentar
+       a área útil da imagem.
+    */
+
+    .screen-viewer {
+        grid-template-rows:
+            auto
+            minmax(0, 1fr);
+    }
+
+    .screen-viewer-header {
+        flex-direction: row;
+        align-items: center;
+
+        padding:
+            5px
+            8px;
+    }
+
+    .screen-viewer-title-area {
+        width: 160px;
+        flex: 0 0 160px;
+    }
+
+    .screen-viewer-title-area h2 {
+        font-size: 12px;
+    }
+
+    .screen-viewer-label {
+        display: none;
+    }
+
+    .screen-viewer-controls {
+        flex: 1;
+
+        padding-bottom: 0;
+    }
+
+    .viewer-control-button,
+    .viewer-close-button,
+    .viewer-zoom-value {
+        height: 32px;
+    }
+
+    .viewer-control-button:not(.viewer-control-text) {
+        width: 32px;
+        min-width: 32px;
+    }
+
+    .viewer-close-button {
+        width: 32px;
+        min-width: 32px;
+    }
+
+    /*
+       Esconde o rodapé em paisagem baixa.
+    */
+
+    .screen-viewer-footer {
+        display: none;
+    }
+}
+
+
+/* ============================================================
+   13.7 TELAS MUITO BAIXAS
+   ============================================================ */
+
+@media (
+    min-width: 992px
+) and (
+    max-height: 700px
+) {
+
+    .screen-viewer-header {
+        min-height: 60px;
+        padding-block: 8px;
+    }
+
+    .viewer-control-button,
+    .viewer-close-button,
+    .viewer-zoom-value {
+        height: 34px;
+    }
+
+    .screen-viewer-footer {
+        min-height: 40px;
+        padding-block: 6px;
+    }
+}
+
+
+/* ============================================================
+   13.8 DISPOSITIVOS COM TOQUE
+   ============================================================ */
+
+@media (hover: none) and (pointer: coarse) {
+
+    /*
+       Garante áreas de toque confortáveis.
+    */
+
+    .open-viewer-button,
+    .viewer-control-button,
+    .viewer-close-button {
+        touch-action: manipulation;
+    }
+
+    .viewer-control-button,
+    .viewer-close-button {
+        min-width: 42px;
+        min-height: 42px;
+    }
+
+    /*
+       Em telas de toque, cursor visual não é necessário.
+    */
+
+    .screen-viewer-stage,
+    .screen-viewer-stage.is-dragging {
+        cursor: default;
+    }
+
+    /*
+       Evita seleção e gestos nativos conflitantes.
+    */
+
+    .screen-viewer-stage,
+    .viewer-image-container,
+    .screen-viewer-image {
+        -webkit-touch-callout: none;
+        -webkit-user-select: none;
+        user-select: none;
+    }
+}
+
+
+/* ============================================================
+   13.9 VISUALIZADOR EM TELA CHEIA
+   ============================================================ */
+
+@media (max-width: 991.98px) {
+
+    .screen-viewer:fullscreen .screen-viewer-header {
+        padding-top:
+            max(
+                9px,
+                env(safe-area-inset-top)
+            );
+    }
+
+    .screen-viewer:fullscreen .screen-viewer-footer {
+        padding-bottom:
+            max(
+                8px,
+                env(safe-area-inset-bottom)
+            );
+    }
+}
+
+
+/* ============================================================
+   13.10 ALTO CONTRASTE
+   ============================================================ */
+
+@media (prefers-contrast: more) {
+
+    .screen-viewer-header,
+    .screen-viewer-footer {
+        border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .viewer-control-button,
+    .viewer-close-button,
+    .viewer-zoom-value {
+        border-width: 2px;
+        border-color: rgba(255, 255, 255, 0.6);
+    }
+
+    .screen-viewer-image {
+        box-shadow:
+            0 0 0 2px #ffffff,
+            0 25px 70px rgba(0, 0, 0, 0.6);
+    }
+}

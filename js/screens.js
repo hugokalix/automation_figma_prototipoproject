@@ -35,6 +35,12 @@ const screens = [
 
         image: "assets/images/desktop/login.png",
 
+        images: {
+            desktop: "assets/images/desktop/login.png",
+            tablet: "assets/images/tablet/login.png",
+            mobile: "assets/images/mobile/login.png"
+        },
+
         alt:
             "Tela de login da plataforma HealthCorp com campos de usuário e senha",
 
@@ -84,6 +90,12 @@ const screens = [
         image:
             "assets/images/desktop/dashboard-colaborador.png",
 
+        images: {
+            desktop: "assets/images/desktop/dashboard-colaborador.png",
+            tablet: "assets/images/tablet/dashboard-colaborador.png",
+            mobile: "assets/images/mobile/dashboard-colaborador.png"
+        },
+
         alt:
             "Dashboard do colaborador com consultas, documentos, campanhas e indicadores de bem-estar",
 
@@ -128,6 +140,12 @@ const screens = [
 
         image:
             "assets/images/desktop/agendamento.png",
+
+        images: {
+            desktop: "assets/images/desktop/agendamento.png",
+            tablet: "assets/images/tablet/agendamento.png",
+            mobile: "assets/images/mobile/agendamento.png"
+        },
 
         alt:
             "Tela de agendamento com busca de profissional, seleção de data e confirmação",
@@ -174,6 +192,12 @@ const screens = [
 
         image:
             "assets/images/desktop/telemedicina.png",
+
+        images: {
+            desktop: "assets/images/desktop/telemedicina.png",
+            tablet: "assets/images/tablet/telemedicina.png",
+            mobile: "assets/images/mobile/telemedicina.png"
+        },
 
         alt:
             "Tela de teleconsulta com vídeo, chat, receita digital e atestado médico",
@@ -224,6 +248,12 @@ const screens = [
         image:
             "assets/images/desktop/carteira-digital.png",
 
+        images: {
+            desktop: "assets/images/desktop/carteira-digital.png",
+            tablet: "assets/images/tablet/carteira-digital.png",
+            mobile: "assets/images/mobile/carteira-digital.png"
+        },
+
         alt:
             "Carteira Digital com documentos, compartilhamentos e histórico de acessos",
 
@@ -272,6 +302,15 @@ const screens = [
         image:
             "assets/images/desktop/colaborador/campanhas-notificacoes.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/colaborador/campanhas-notificacoes.png",
+            tablet:
+                "assets/images/tablet/colaborador/campanhas-notificacoes.png",
+            mobile:
+                "assets/images/mobile/colaborador/campanhas-notificacoes.png"
+        },
+
         alt:
             "Tela de campanhas e notificações do colaborador",
 
@@ -316,6 +355,15 @@ const screens = [
 
         image:
             "assets/images/desktop/colaborador/wearables.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/colaborador/wearables.png",
+            tablet:
+                "assets/images/tablet/colaborador/wearables.png",
+            mobile:
+                "assets/images/mobile/colaborador/wearables.png"
+        },
 
         alt:
             "Tela de gerenciamento dos dispositivos wearables do colaborador",
@@ -364,6 +412,15 @@ const screens = [
         image:
             "assets/images/desktop/colaborador/assistente-virtual.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/colaborador/assistente-virtual.png",
+            tablet:
+                "assets/images/tablet/colaborador/assistente-virtual.png",
+            mobile:
+                "assets/images/mobile/colaborador/assistente-virtual.png"
+        },
+
         alt:
             "Assistente virtual HealthBot auxiliando o colaborador",
 
@@ -410,6 +467,15 @@ const screens = [
 
         image:
             "assets/images/desktop/colaborador/seguranca-privacidade.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/colaborador/seguranca-privacidade.png",
+            tablet:
+                "assets/images/tablet/colaborador/seguranca-privacidade.png",
+            mobile:
+                "assets/images/mobile/colaborador/seguranca-privacidade.png"
+        },
 
         alt:
             "Tela de segurança e privacidade da conta do colaborador",
@@ -462,6 +528,15 @@ const screens = [
         image:
             "assets/images/desktop/cadastro-profissional/dados-pessoais.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/cadastro-profissional/dados-pessoais.png",
+            tablet:
+                "assets/images/tablet/cadastro-profissional/dados-pessoais.png",
+            mobile:
+                "assets/images/mobile/cadastro-profissional/dados-pessoais.png"
+        },
+
         alt:
             "Etapa de dados pessoais do cadastro profissional",
 
@@ -509,6 +584,15 @@ const screens = [
         image:
             "assets/images/desktop/cadastro-profissional/endereco-contato.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/cadastro-profissional/endereco-contato.png",
+            tablet:
+                "assets/images/tablet/cadastro-profissional/endereco-contato.png",
+            mobile:
+                "assets/images/mobile/cadastro-profissional/endereco-contato.png"
+        },
+
         alt:
             "Etapa de endereço e contato do cadastro profissional",
 
@@ -555,6 +639,15 @@ const screens = [
 
         image:
             "assets/images/desktop/cadastro-profissional/documentos-profissionais.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/cadastro-profissional/documentos-profissionais.png",
+            tablet:
+                "assets/images/tablet/cadastro-profissional/documentos-profissionais.png",
+            mobile:
+                "assets/images/mobile/cadastro-profissional/documentos-profissionais.png"
+        },
 
         alt:
             "Etapa de envio de documentos profissionais",
@@ -604,6 +697,15 @@ const screens = [
         image:
             "assets/images/desktop/cadastro-profissional/revisao-cadastro.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/cadastro-profissional/revisao-cadastro.png",
+            tablet:
+                "assets/images/tablet/cadastro-profissional/revisao-cadastro.png",
+            mobile:
+                "assets/images/mobile/cadastro-profissional/revisao-cadastro.png"
+        },
+
         alt:
             "Tela de revisão do cadastro profissional",
 
@@ -649,6 +751,15 @@ const screens = [
 
         image:
             "assets/images/desktop/cadastro-profissional/cadastro-enviado.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/cadastro-profissional/cadastro-enviado.png",
+            tablet:
+                "assets/images/tablet/cadastro-profissional/cadastro-enviado.png",
+            mobile:
+                "assets/images/mobile/cadastro-profissional/cadastro-enviado.png"
+        },
 
         alt:
             "Confirmação de envio do cadastro profissional",
@@ -698,6 +809,15 @@ const screens = [
 
         image:
             "assets/images/desktop/admin/dashboard-administrativo.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/admin/dashboard-administrativo.png",
+            tablet:
+                "assets/images/tablet/admin/dashboard-administrativo.png",
+            mobile:
+                "assets/images/mobile/admin/dashboard-administrativo.png"
+        },
 
         alt:
             "Dashboard administrativo da plataforma HealthCorp",
@@ -749,6 +869,15 @@ const screens = [
         image:
             "assets/images/desktop/admin/usuarios.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/admin/usuarios.png",
+            tablet:
+                "assets/images/tablet/admin/usuarios.png",
+            mobile:
+                "assets/images/mobile/admin/usuarios.png"
+        },
+
         alt:
             "Tela administrativa de gerenciamento de usuários",
 
@@ -796,6 +925,15 @@ const screens = [
 
         image:
             "assets/images/desktop/admin/colaboradores.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/admin/colaboradores.png",
+            tablet:
+                "assets/images/tablet/admin/colaboradores.png",
+            mobile:
+                "assets/images/mobile/admin/colaboradores.png"
+        },
 
         alt:
             "Tela administrativa de gerenciamento de colaboradores",
@@ -845,6 +983,15 @@ const screens = [
         image:
             "assets/images/desktop/admin/profissionais.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/admin/profissionais.png",
+            tablet:
+                "assets/images/tablet/admin/profissionais.png",
+            mobile:
+                "assets/images/mobile/admin/profissionais.png"
+        },
+
         alt:
             "Tela administrativa de gerenciamento de profissionais de saúde",
 
@@ -892,6 +1039,15 @@ const screens = [
 
         image:
             "assets/images/desktop/admin/instituicoes.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/admin/instituicoes.png",
+            tablet:
+                "assets/images/tablet/admin/instituicoes.png",
+            mobile:
+                "assets/images/mobile/admin/instituicoes.png"
+        },
 
         alt:
             "Tela administrativa de gerenciamento de instituições",
@@ -941,6 +1097,15 @@ const screens = [
         image:
             "assets/images/desktop/admin/especialidades.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/admin/especialidades.png",
+            tablet:
+                "assets/images/tablet/admin/especialidades.png",
+            mobile:
+                "assets/images/mobile/admin/especialidades.png"
+        },
+
         alt:
             "Tela administrativa de gerenciamento de especialidades médicas",
 
@@ -988,6 +1153,15 @@ const screens = [
 
         image:
             "assets/images/desktop/admin/agendamento.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/admin/agendamento.png",
+            tablet:
+                "assets/images/tablet/admin/agendamento.png",
+            mobile:
+                "assets/images/mobile/admin/agendamento.png"
+        },
 
         alt:
             "Tela administrativa de gerenciamento de agendamentos",
@@ -1037,6 +1211,15 @@ const screens = [
         image:
             "assets/images/desktop/admin/telemedicina.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/admin/telemedicina.png",
+            tablet:
+                "assets/images/tablet/admin/telemedicina.png",
+            mobile:
+                "assets/images/mobile/admin/telemedicina.png"
+        },
+
         alt:
             "Tela administrativa de gerenciamento de telemedicina",
 
@@ -1084,6 +1267,15 @@ const screens = [
 
         image:
             "assets/images/desktop/admin/carteira-digital.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/admin/carteira-digital.png",
+            tablet:
+                "assets/images/tablet/admin/carteira-digital.png",
+            mobile:
+                "assets/images/mobile/admin/carteira-digital.png"
+        },
 
         alt:
             "Tela administrativa da Carteira Digital",
@@ -1133,6 +1325,15 @@ const screens = [
         image:
             "assets/images/desktop/admin/campanhas-notificacoes.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/admin/campanhas-notificacoes.png",
+            tablet:
+                "assets/images/tablet/admin/campanhas-notificacoes.png",
+            mobile:
+                "assets/images/mobile/admin/campanhas-notificacoes.png"
+        },
+
         alt:
             "Tela administrativa de campanhas e notificações",
 
@@ -1181,6 +1382,15 @@ const screens = [
         image:
             "assets/images/desktop/admin/wearables.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/admin/wearables.png",
+            tablet:
+                "assets/images/tablet/admin/wearables.png",
+            mobile:
+                "assets/images/mobile/admin/wearables.png"
+        },
+
         alt:
             "Tela administrativa de gerenciamento de wearables",
 
@@ -1228,6 +1438,15 @@ const screens = [
 
         image:
             "assets/images/desktop/admin/seguranca-privacidade.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/admin/seguranca-privacidade.png",
+            tablet:
+                "assets/images/tablet/admin/seguranca-privacidade.png",
+            mobile:
+                "assets/images/mobile/admin/seguranca-privacidade.png"
+        },
 
         alt:
             "Tela administrativa de segurança e privacidade",
@@ -1278,6 +1497,15 @@ const screens = [
         image:
             "assets/images/desktop/admin/perfis-permissoes.png",
 
+        images: {
+            desktop:
+                "assets/images/desktop/admin/perfis-permissoes.png",
+            tablet:
+                "assets/images/tablet/admin/perfis-permissoes.png",
+            mobile:
+                "assets/images/mobile/admin/perfis-permissoes.png"
+        },
+
         alt:
             "Tela administrativa de perfis e permissões",
 
@@ -1326,6 +1554,15 @@ const screens = [
 
         image:
             "assets/images/desktop/admin/administracao-sistema.png",
+
+        images: {
+            desktop:
+                "assets/images/desktop/admin/administracao-sistema.png",
+            tablet:
+                "assets/images/tablet/admin/administracao-sistema.png",
+            mobile:
+                "assets/images/mobile/admin/administracao-sistema.png"
+        },
 
         alt:
             "Painel administrativo de configurações do sistema",

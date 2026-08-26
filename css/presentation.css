@@ -622,7 +622,7 @@ img {
 
 .screen-presentation {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 340px;
+    grid-template-columns: minmax(0, 1fr) 365px;
     gap: 20px;
 
     flex: 1;
@@ -1066,18 +1066,18 @@ img {
             var(--hc-primary)
         );
 
-    font-size: 11px;
+    font-size: 12px;
     letter-spacing: 0.25px;
 }
 
 .info-panel-header strong {
     color: #ffffff;
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .info-panel-content {
     flex: 1;
-    padding: 23px;
+    padding: 24px;
 
     overflow-y: auto;
 
@@ -1100,7 +1100,7 @@ img {
 
     color: var(--hc-primary-light);
 
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 800;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -1111,7 +1111,7 @@ img {
 
     color: var(--hc-text);
 
-    font-size: 21px;
+    font-size: 23px;
     font-weight: 770;
     letter-spacing: -0.4px;
     line-height: 1.25;
@@ -1122,8 +1122,8 @@ img {
 
     color: var(--hc-text-secondary);
 
-    font-size: 12px;
-    line-height: 1.72;
+    font-size: 14px;
+    line-height: 1.68;
 }
 
 
@@ -1141,7 +1141,7 @@ img {
 
     color: var(--hc-text);
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 800;
 }
 
@@ -1163,8 +1163,8 @@ img {
 
     color: var(--hc-text-secondary);
 
-    font-size: 11px;
-    line-height: 1.48;
+    font-size: 12.5px;
+    line-height: 1.55;
 }
 
 .feature-check {
@@ -1173,8 +1173,8 @@ img {
     justify-content: center;
     flex: 0 0 auto;
 
-    width: 19px;
-    height: 19px;
+    width: 20px;
+    height: 20px;
     margin-top: 1px;
 
     color: var(--hc-success);
@@ -1182,7 +1182,7 @@ img {
 
     border-radius: 50%;
 
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 900;
 }
 
@@ -1232,7 +1232,7 @@ img {
 
     color: var(--hc-primary-dark);
 
-    font-size: 11px;
+    font-size: 12px;
 }
 
 .business-value p {
@@ -1240,8 +1240,8 @@ img {
 
     color: #557078;
 
-    font-size: 10px;
-    line-height: 1.55;
+    font-size: 12px;
+    line-height: 1.6;
 }
 
 
@@ -1271,7 +1271,7 @@ img {
 
     color: #a96b0c;
 
-    font-size: 9px;
+    font-size: 10px;
     font-weight: 800;
     letter-spacing: 0.8px;
     text-transform: uppercase;
@@ -1282,7 +1282,7 @@ img {
 
     color: #6e4b16;
 
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 800;
 }
 
@@ -1291,8 +1291,8 @@ img {
 
     color: #745f3d;
 
-    font-size: 10px;
-    line-height: 1.55;
+    font-size: 11.5px;
+    line-height: 1.6;
 }
 
 .close-feature {
